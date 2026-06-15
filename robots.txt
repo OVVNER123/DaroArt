@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://funny-kitten-f5ce26.netlify.app/sitemap.xml

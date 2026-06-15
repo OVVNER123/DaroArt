@@ -1,137 +1,24 @@
 {
   "items": [
-    {
-      "img": "assets/img/portfolio/drewno-podroznicy.jpg",
-      "title": "Mali Podróżnicy",
-      "cat": "portrety",
-      "sub": "Zdjęcie w drewnie",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-sarmata.jpg",
-      "title": "Portret sarmacki",
-      "cat": "portrety",
-      "sub": "Portret w drewnie",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-monalisa.jpg",
-      "title": "Mona Lisa po naszemu",
-      "cat": "popkultura",
-      "sub": "Grafika na drewnie",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-michal.jpg",
-      "title": "Św. Michał Archanioł",
-      "cat": "sakralne",
-      "sub": "Grawer sakralny",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-jezus-pasterz.jpg",
-      "title": "Dobry Pasterz",
-      "cat": "sakralne",
-      "sub": "Grawer sakralny",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-jezus-ramka.jpg",
-      "title": "Chrystus w ramie",
-      "cat": "sakralne",
-      "sub": "Obraz w drewnie",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-matka-boska.jpg",
-      "title": "Matka Boska",
-      "cat": "sakralne",
-      "sub": "Grawer sakralny",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-jezus-plaster.jpg",
-      "title": "Jezus na plastrze drewna",
-      "cat": "sakralne",
-      "sub": "Plaster drewna",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-sport.jpg",
-      "title": "Klaudia Budasz — Mistrz Polski",
-      "cat": "sport",
-      "sub": "Pamiątka sportowa",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-herb1.jpg",
-      "title": "Herb klubowy",
-      "cat": "sport",
-      "sub": "Warstwowy herb",
-      "wide": true
-    },
-    {
-      "img": "assets/img/portfolio/drewno-herb2.jpg",
-      "title": "Herb piłkarski",
-      "cat": "sport",
-      "sub": "Warstwowy herb",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-para.jpg",
-      "title": "Dla zakochanych",
-      "cat": "bliscy",
-      "sub": "Prezent dla pary",
-      "wide": true
-    },
-    {
-      "img": "assets/img/portfolio/drewno-rodzina.jpg",
-      "title": "Portret rodzinny",
-      "cat": "bliscy",
-      "sub": "Ze zdjęcia",
-      "wide": true
-    },
-    {
-      "img": "assets/img/portfolio/drewno-koza.jpg",
-      "title": "Pamiątka z dedykacją",
-      "cat": "bliscy",
-      "sub": "Obraz w ramie",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-narodziny.jpg",
-      "title": "Metryczka narodzin",
-      "cat": "bliscy",
-      "sub": "Pamiątka dla dziecka",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-wiedzmin.jpg",
-      "title": "Wiedźmin",
-      "cat": "popkultura",
-      "sub": "Grawer w drewnie",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-skyrim.jpg",
-      "title": "Skyrim",
-      "cat": "popkultura",
-      "sub": "Grawer w drewnie",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-zubr.jpg",
-      "title": "Żubr na plastrze drewna",
-      "cat": "natura",
-      "sub": "Plaster drewna",
-      "wide": false
-    },
-    {
-      "img": "assets/img/portfolio/drewno-wilk.jpg",
-      "title": "Wilki z imionami",
-      "cat": "natura",
-      "sub": "Grawer w drewnie",
-      "wide": false
-    }
+    { "img": "assets/img/portfolio/drewno-podroznicy.jpg",     "title": "Mali Podróżnicy",              "cat": "portrety",   "sub": "Zdjęcie w drewnie",   "wide": false },
+    { "img": "assets/img/portfolio/drewno-sarmata.jpg",        "title": "Portret sarmacki",             "cat": "portrety",   "sub": "Portret w drewnie",   "wide": false },
+    { "img": "assets/img/portfolio/drewno-portret.jpg",        "title": "Portret pirograficzny",        "cat": "portrety",   "sub": "Ze zdjęcia",          "wide": false },
+    { "img": "assets/img/portfolio/drewno-monalisa.jpg",       "title": "Mona Lisa po naszemu",         "cat": "popkultura", "sub": "Grafika na drewnie",  "wide": false },
+    { "img": "assets/img/portfolio/drewno-michal.jpg",         "title": "Św. Michał Archanioł",         "cat": "sakralne",   "sub": "Grawer sakralny",     "wide": false },
+    { "img": "assets/img/portfolio/drewno-jezus-pasterz.jpg",  "title": "Dobry Pasterz",                "cat": "sakralne",   "sub": "Grawer sakralny",     "wide": false },
+    { "img": "assets/img/portfolio/drewno-jezus-ramka.jpg",    "title": "Chrystus w ramie",             "cat": "sakralne",   "sub": "Obraz w drewnie",     "wide": false },
+    { "img": "assets/img/portfolio/drewno-matka-boska.jpg",    "title": "Matka Boska",                  "cat": "sakralne",   "sub": "Grawer sakralny",     "wide": false },
+    { "img": "assets/img/portfolio/drewno-jezus-plaster.jpg",  "title": "Jezus na plastrze drewna",     "cat": "sakralne",   "sub": "Plaster drewna",      "wide": false },
+    { "img": "assets/img/portfolio/drewno-sport.jpg",          "title": "Klaudia Budasz — Mistrz Polski","cat": "sport",     "sub": "Pamiątka sportowa",   "wide": false },
+    { "img": "assets/img/portfolio/drewno-herb1.jpg",          "title": "Herb klubowy",                 "cat": "sport",      "sub": "Warstwowy herb",      "wide": true },
+    { "img": "assets/img/portfolio/drewno-herb2.jpg",          "title": "Herb piłkarski",               "cat": "sport",      "sub": "Warstwowy herb",      "wide": false },
+    { "img": "assets/img/portfolio/drewno-para.jpg",           "title": "Dla zakochanych",              "cat": "bliscy",     "sub": "Prezent dla pary",    "wide": true },
+    { "img": "assets/img/portfolio/drewno-rodzina.jpg",        "title": "Portret rodzinny",             "cat": "bliscy",     "sub": "Ze zdjęcia",          "wide": true },
+    { "img": "assets/img/portfolio/drewno-koza.jpg",           "title": "Pamiątka z dedykacją",         "cat": "bliscy",     "sub": "Obraz w ramie",       "wide": false },
+    { "img": "assets/img/portfolio/drewno-narodziny.jpg",      "title": "Metryczka narodzin",           "cat": "bliscy",     "sub": "Pamiątka dla dziecka","wide": false },
+    { "img": "assets/img/portfolio/drewno-wiedzmin.jpg",       "title": "Wiedźmin",                     "cat": "popkultura", "sub": "Grawer w drewnie",    "wide": false },
+    { "img": "assets/img/portfolio/drewno-skyrim.jpg",         "title": "Skyrim",                       "cat": "popkultura", "sub": "Grawer w drewnie",    "wide": false },
+    { "img": "assets/img/portfolio/drewno-zubr.jpg",           "title": "Żubr na plastrze drewna",      "cat": "natura",     "sub": "Plaster drewna",      "wide": false },
+    { "img": "assets/img/portfolio/drewno-wilk.jpg",           "title": "Wilki z imionami",             "cat": "natura",     "sub": "Grawer w drewnie",    "wide": false }
   ]
 }
