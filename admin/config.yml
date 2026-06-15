@@ -1,0 +1,49 @@
+# ============================================================
+#  DaroArt — konfiguracja panelu (Sveltia CMS / Decap CMS)
+#  WAŻNE: w polu "repo" wpisz swój login GitHub i nazwę repozytorium,
+#  np.  repo: jan-kowalski/daroart-strona
+# ============================================================
+
+backend:
+  name: github
+  repo: OVVNER123/DaroArt
+  branch: main
+
+# Gdzie panel zapisuje wgrane zdjęcia
+media_folder: "assets/img/portfolio"
+public_folder: "assets/img/portfolio"
+
+# Język panelu
+locale: "pl"
+
+collections:
+  - name: "portfolio"
+    label: "Portfolio — prace"
+    description: "Dodawaj, edytuj i usuwaj prace pokazywane w galerii na stronie."
+    files:
+      - name: "prace"
+        label: "Galeria prac"
+        file: "assets/data/portfolio.json"
+        description: "Lista wszystkich prac. Kliknij + aby dodać nową."
+        fields:
+          - label: "Prace"
+            name: "items"
+            label_singular: "Praca"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Zdjęcie", name: "img", widget: "image", hint: "Wgraj zdjęcie pracy (najlepiej pionowe)." }
+              - { label: "Tytuł", name: "title", widget: "string", hint: "Np. „Portret rodzinny”." }
+              - label: "Kategoria"
+                name: "cat"
+                widget: "select"
+                default: "portrety"
+                options:
+                  - { label: "Portrety i zdjęcia", value: "portrety" }
+                  - { label: "Sakralne", value: "sakralne" }
+                  - { label: "Sport i hobby", value: "sport" }
+                  - { label: "Dla bliskich", value: "bliscy" }
+                  - { label: "Pop-kultura", value: "popkultura" }
+                  - { label: "Natura", value: "natura" }
+              - { label: "Podpis (mały, nad tytułem)", name: "sub", widget: "string", required: false, hint: "Np. „Zdjęcie w drewnie”." }
+              - { label: "Zdjęcie szerokie (poziome)?", name: "wide", widget: "boolean", default: false }

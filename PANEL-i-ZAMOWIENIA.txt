@@ -1,0 +1,124 @@
+============================================================
+  DaroArt — PANEL DO ZDJĘĆ  +  NUMERY ZAMÓWIEŃ
+  (instrukcja krok po kroku, po ludzku)
+============================================================
+
+Masz teraz dwie nowe rzeczy:
+  1) PANEL graficzny do dodawania zdjęć do portfolio (bez kodu).
+  2) NUMERY ZAMÓWIEŃ w formularzu — każde zapytanie dostaje numer,
+     po którym łatwo odszukasz klienta.
+
+Najpierw najważniejsze: numery zamówień działają OD RAZU.
+Panel wymaga jednorazowego połączenia ze stroną (10–15 min) — opis niżej.
+
+
+============================================================
+CZĘŚĆ 1.  NUMERY ZAMÓWIEŃ  (już działa)
+============================================================
+
+Jak to działa:
+- Klient wypełnia formularz i klika „Wyślij zapytanie”.
+- Od razu na ekranie pojawia mu się jego numer, np.:
+        Twój numer zamówienia: DA-20260615-Q8LG
+- Ten sam numer trafia na Twojego maila (maklermym@gmail.com)
+  — jest w TEMACIE wiadomości oraz w treści.
+
+Jak odszukać klienta:
+- Wejdź na swoją skrzynkę Gmail i w wyszukiwarce u góry wpisz numer,
+  np.  DA-20260615-Q8LG   — wyświetli się dokładnie ta wiadomość.
+- Możesz też szukać po nazwisku albo mailu klienta.
+
+Tyle. Nie musisz nic instalować — to wystarcza do „namierzania” klientów.
+
+(Opcja dla zaawansowanych: zamiast skrzynki Gmail można zbierać wszystkie
+ zamówienia w jednej tabeli Google. Jeśli będziesz tego chciał — napisz,
+ przygotuję gotowy arkusz „rejestr zamówień”.)
+
+
+============================================================
+CZĘŚĆ 2.  PANEL DO DODAWANIA ZDJĘĆ
+============================================================
+
+Panel to strona, na którą się logujesz i klikając dodajesz prace do
+portfolio: wgrywasz zdjęcie, wpisujesz tytuł, wybierasz kategorię — i praca
+sama pojawia się na stronie. Zero kodu.
+
+Żeby panel działał, strona musi być w internecie i połączona z kontem,
+które przechowuje zmiany. Robi się to RAZ. Potrzebujesz dwóch darmowych kont:
+  • GitHub  (https://github.com)   — magazyn plików strony
+  • Netlify (https://netlify.com)  — darmowy hosting (publikacja strony)
+
+------------------------------------------------------------
+KROK 1 — Załóż konto GitHub i wrzuć tam stronę
+------------------------------------------------------------
+1) Wejdź na https://github.com i załóż darmowe konto (Sign up).
+2) Po zalogowaniu kliknij „+” (góra, prawy róg) → „New repository”.
+3) Nazwa repozytorium (Repository name) wpisz:  daroart-strona
+   Ustaw „Public” lub „Private” (obie działają) i kliknij „Create repository”.
+4) Na stronie nowego repozytorium kliknij „uploading an existing file”
+   (lub: Add file → Upload files).
+5) Przeciągnij tam CAŁĄ zawartość folderu „DaroArt-Strona”
+   (wszystkie pliki i foldery: index.html, css, js, assets, admin, …).
+   Poczekaj aż się wgra i kliknij „Commit changes”.
+
+------------------------------------------------------------
+KROK 2 — Wpisz nazwę swojego repozytorium do panelu
+------------------------------------------------------------
+1) Otwórz plik  admin/config.yml  (na GitHub kliknij go i kliknij ołówek
+   „Edit”, albo popraw lokalnie przed wgraniem).
+2) Znajdź linijkę:
+        repo: TWOJ-LOGIN-GITHUB/daroart-strona
+   i wpisz swój login GitHub zamiast „TWOJ-LOGIN-GITHUB”, np.:
+        repo: darek-kowalski/daroart-strona
+3) Zapisz (Commit changes).
+
+------------------------------------------------------------
+KROK 3 — Opublikuj stronę na Netlify
+------------------------------------------------------------
+1) Wejdź na https://netlify.com i kliknij „Sign up” → „Sign up with GitHub”
+   (zaloguj się przez GitHub — najprościej).
+2) Kliknij „Add new site” → „Import an existing project” → „GitHub”.
+3) Wybierz repozytorium  daroart-strona.
+4) Nic nie zmieniaj w ustawieniach budowania — kliknij „Deploy”.
+5) Po chwili dostaniesz adres strony, np.  twoja-nazwa.netlify.app
+   — to Twoja strona w internecie. Działa już formularz i numery zamówień.
+
+------------------------------------------------------------
+KROK 4 — Włącz logowanie do panelu
+------------------------------------------------------------
+To jedyny „techniczny” fragment — połączenie panelu z GitHub, żeby panel
+mógł zapisywać zmiany. Najproszczej zrobić to razem: napisz do mnie
+„jestem na kroku 4”, a poprowadzę Cię klik po kliku (zależnie od tego,
+co Netlify pokaże na Twoim koncie).
+
+Po włączeniu logowania panel otwierasz pod adresem:
+        twoja-nazwa.netlify.app/admin
+logujesz się i możesz dodawać prace.
+
+------------------------------------------------------------
+JAK DODAĆ ZDJĘCIE (gdy panel już działa)
+------------------------------------------------------------
+1) Wejdź na  …/admin  i zaloguj się.
+2) Kliknij „Portfolio — prace” → „Galeria prac”.
+3) Kliknij „+” przy liście, aby dodać nową pracę:
+      • Zdjęcie  — wgraj plik (najlepiej pionowe, ostre zdjęcie),
+      • Tytuł    — np. „Portret rodzinny”,
+      • Kategoria — wybierz z listy,
+      • Podpis    — mały tekst nad tytułem (opcjonalnie),
+      • Szerokie  — zaznacz tylko dla zdjęć poziomych.
+4) Kliknij „Save”, a potem „Publish”.
+   Po chwili praca pojawi się na stronie automatycznie.
+
+Wskazówka: duże zdjęcia z telefonu działają, ale lżejsze (do ~1500 px)
+ładują się szybciej. W razie potrzeby mogę dodać automatyczne zmniejszanie.
+
+
+============================================================
+DObra wiadomość
+============================================================
+Jeśli kroki z GitHub/Netlify będą dla Ciebie niewygodne — nie musisz ich
+robić sam. Możesz przysyłać mi nowe zdjęcia z tytułami, a ja dodam je do
+strony. Panel jest po to, żebyś mógł robić to samodzielnie, kiedy zechcesz.
+
+W razie pytań do każdego kroku — pisz śmiało.
+============================================================
